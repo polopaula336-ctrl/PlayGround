@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>Rastro Vaquero</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main id="gameShell">
+    <canvas id="game" aria-label="Juego de arreo de ganado"></canvas>
+
+    <header class="topHud">
+      <div class="brand"><span class="brandMark">◆</span><div><b>RASTRO VAQUERO</b><small>TIERRA DE RIO GRANDE</small></div></div>
+      <div class="herdCount"><span>GANADO ENTREGADO</span><strong id="delivered">0 / 8</strong></div>
+    </header>
+
+    <aside class="quest" id="quest">
+      <span class="eyebrow">MISIÓN ACTUAL</span>
+      <strong>Arrea el ganado</strong>
+      <p>Guía a las vacas hacia el corral del pueblo.</p>
+      <div class="progress"><i id="progress"></i></div>
+    </aside>
+
+    <div class="objective" id="objective"><span></span><b id="objectiveText">Pueblo de San Roque · 620 m</b></div>
+
+    <div class="controls">
+      <div class="controlGroup">
+        <button id="whistle" class="action"><span>♪</span><small>SILBAR</small></button>
+        <button id="lasso" class="action"><span>◉</span><small>LAZO</small></button>
+      </div>
+      <div class="controlGroup drive">
+        <button data-key="w" class="key up">▲</button>
+        <button data-key="a" class="key left">◀</button>
+        <button data-key="s" class="key down">▼</button>
+        <button data-key="d" class="key right">▶</button>
+      </div>
+    </div>
+
+    <section class="intro" id="intro">
+      <div class="poster">
+        <span class="eyebrow">MISIONES DEL OESTE</span>
+        <h1>Rastro<br><em>Vaquero</em></h1>
+        <p>Lleva el ganado al pueblo antes de que caiga la noche.</p>
+        <button id="start">INICIAR ARREO <span>→</span></button>
+      </div>
+    </section>
+
+    <div class="toast" id="toast"></div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
